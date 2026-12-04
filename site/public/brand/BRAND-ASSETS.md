@@ -14,9 +14,9 @@ interface; it does not use or modify Nova Ingot artwork.
 
 The files above are intentionally separate from Terminal Nova's four
 approved identity copies used by the STTN documentation demo. The maintained
-[brand guidance](https://github.com/Knowledge-Forge-AI/theme-forge-terminal-nova/blob/461d9add96ed6c04b341e31305697a9046eed1a8/README-BRAND.md)
-is the source of identity-use strategy; this inventory does not add legal
-terms or grant artwork permissions.
+[site brand guidance](README-BRAND.md)
+explains identity use and records the historical policy digest. Existing
+legal terms and artwork permissions govern use.
 
 The PNG is a mechanical metadata-delivery raster of the editable SVG. The
 Sharp renderer's Apache-2.0 software terms apply to that tool, not as a new

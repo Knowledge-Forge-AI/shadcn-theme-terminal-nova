@@ -31,4 +31,4 @@ Button, Card, Input, Label, Table, and Dialog are adapted from the pinned shadcn
 
 The build emits `THIRD-PARTY-NOTICES.txt` and `third-party-modules.json` for bundled dependency notices and source attribution. The inventory's `bundledModules` list contains bundled package-module records; its explicit CSS and generated-runtime inputs remain separate. Their successful generation and inspection are required before publishing a build.
 
-Software and identity use retain their existing terms. This site uses a text wordmark and does not modify or embed Nova Ingot artwork. The [pinned Terminal Nova brand policy](https://github.com/Knowledge-Forge-AI/theme-forge-terminal-nova/blob/461d9add96ed6c04b341e31305697a9046eed1a8/README-BRAND.md) records source identity guidance; it changes no existing software or artwork license grant.
+Software and identity use retain their existing terms. This site uses a text wordmark and does not modify or embed Nova Ingot artwork. The [site brand guidance](public/brand/README-BRAND.md) records source identity guidance; it changes no existing software or artwork license grant.

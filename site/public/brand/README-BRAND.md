@@ -7,13 +7,17 @@ metadata; `cttn-social.png` is its deterministic 1200×630 metadata-delivery
 raster. They are not copies of the four Starlight Theme Terminal Nova
 identity treatments.
 
-For a use that identifies the upstream Terminal Nova brand, consult the
-[maintained Terminal Nova brand guidance](https://github.com/Knowledge-Forge-AI/theme-forge-terminal-nova/blob/461d9add96ed6c04b341e31305697a9046eed1a8/README-BRAND.md).
-Follow that guidance's strategy: keep approved identity treatments intact,
-preserve proportions and clear space, choose the treatment for its actual
-background, use only authorized source assets, and do not imply endorsement
-or official status. This pointer adds no blanket artwork or trademark license
-and does not change any existing legal term.
+For Terminal Nova identity use, keep the approved treatment intact and select
+it for the actual background. Preserve its proportions and at least one-sixth
+of the displayed mark width as clear space on all sides. Use authorized source
+assets in their original colors and geometry. Represent endorsement or
+official status only with authorization. The upstream curved-corner terminal-window
+mark and its face-like expression belong to Starlight Theme Terminal.
+Existing software, artwork, and trademark terms govern use.
+
+The historical Terminal Nova policy has SHA-256
+`966282712d1107318de7d51edd20bfbd282c4afeb8505341d7480c33a72e39e6`.
+[BRAND-ASSETS.md](BRAND-ASSETS.md) records this site's asset provenance.
 
 ## Software and source terms
 
