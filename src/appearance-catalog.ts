@@ -11,14 +11,14 @@ export const appearanceCatalog = /*#__PURE__*/ Object.freeze({
     {
       "role": "solar",
       "package": "@knowledge-forge-ai/theme-forge-solar-sail",
-      "version": "0.3.0",
-      "sha256": "65070c3478a1d55476c1b09fbe1dcadfdf7c3d3aa54a154bc9ac9e299411f415"
+      "version": "0.4.0",
+      "sha256": "f0fe52ad4ec89f645e858cf591594f277f485c3c4b87d6d243722ba9609b0cc8"
     },
     {
       "role": "loom",
       "package": "@knowledge-forge-ai/theme-forge-stellar-loom",
-      "version": "0.5.0",
-      "sha256": "4e7a7d436c09ba111f5dca8101876c6e085ad15859d96bab8f728c5669880b5f"
+      "version": "0.6.0",
+      "sha256": "cb279156914eea2e7033b1db9266cd37b730ea5c4d99d71a4b6597351f22c436"
     }
   ],
   "sttnTemplateSha256": "436e278cdbe3a37e06048504df3897d65230318f17b7ebd754060c2866703324",
@@ -77,18 +77,18 @@ export const appearanceCatalog = /*#__PURE__*/ Object.freeze({
       {
         "role": "solar",
         "package": "@knowledge-forge-ai/theme-forge-solar-sail",
-        "version": "0.3.0",
-        "sha256": "65070c3478a1d55476c1b09fbe1dcadfdf7c3d3aa54a154bc9ac9e299411f415",
-        "integrity": "sha512-UFXyo3upUlj7x7eCMn9Aay9OlvnDhNZ4recQhl9YWA2OSAKnjNQGJZBfbYS6Q0XUO+nZY+oEG1Nvu3xAOuo8vg==",
-        "sha512": "sha512-UFXyo3upUlj7x7eCMn9Aay9OlvnDhNZ4recQhl9YWA2OSAKnjNQGJZBfbYS6Q0XUO+nZY+oEG1Nvu3xAOuo8vg=="
+        "version": "0.4.0",
+        "sha256": "f0fe52ad4ec89f645e858cf591594f277f485c3c4b87d6d243722ba9609b0cc8",
+        "integrity": "sha512-kHOoYq0JWEuWxhRNOGLQgYP5P4oU6bKIHaDjcZXcyYZjD80WUvyHIgS1AyRI3OOXJeGnWTxPDt4h8MXk4sjGyg==",
+        "sha512": "sha512-kHOoYq0JWEuWxhRNOGLQgYP5P4oU6bKIHaDjcZXcyYZjD80WUvyHIgS1AyRI3OOXJeGnWTxPDt4h8MXk4sjGyg=="
       },
       {
         "role": "loom",
         "package": "@knowledge-forge-ai/theme-forge-stellar-loom",
-        "version": "0.5.0",
-        "sha256": "4e7a7d436c09ba111f5dca8101876c6e085ad15859d96bab8f728c5669880b5f",
-        "integrity": "sha512-1tgZbcrBCxLZj0rkhCX7XnEVUCAmecS2FefY7TPnjP9o82vSjKnj3h6g3DX/QT7u3CWn+pXfPzQokrlrp6Q8iQ==",
-        "sha512": "sha512-1tgZbcrBCxLZj0rkhCX7XnEVUCAmecS2FefY7TPnjP9o82vSjKnj3h6g3DX/QT7u3CWn+pXfPzQokrlrp6Q8iQ=="
+        "version": "0.6.0",
+        "sha256": "cb279156914eea2e7033b1db9266cd37b730ea5c4d99d71a4b6597351f22c436",
+        "integrity": "sha512-v7A7t62LZob8AyMKcOorv93w/4POSPDbydoUUPM1yuMj8f4YtBDWhy93ueB2LR3/Kd5g4PDu7m0U32KqzUSTjg==",
+        "sha512": "sha512-v7A7t62LZob8AyMKcOorv93w/4POSPDbydoUUPM1yuMj8f4YtBDWhy93ueB2LR3/Kd5g4PDu7m0U32KqzUSTjg=="
       }
     ]
   },

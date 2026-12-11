@@ -40,7 +40,7 @@ after(() => engines && rmSync(engines.work, { recursive: true, force: true }));
 
 test("package composition is deterministic and remains closed", () => {
   assert.deepEqual([...first.files.keys()], [...second.files.keys()]);
-  for (const [path, content] of first.files) assert.equal(content, second.files.get(path), path);
+  for (const [path, content] of first.files) assert.ok(Buffer.from(content).equals(Buffer.from(second.files.get(path))), path);
   const provenance = verifyCandidate(first.files);
   assert.equal(provenance.inventoryDigest, first.provenance.inventoryDigest);
   assert.equal(first.files.has("package-lock.json"), false);
@@ -88,7 +88,7 @@ test("consumer files expose all six CTTN/STTN styles and runtime data", () => {
 test("existing package manifest metadata is unchanged", () => {
   const candidatePackage = JSON.parse(first.files.get("package.json"));
   assert.deepEqual(candidatePackage, sourcePackage);
-  assert.equal(candidatePackage.version, "0.2.0");
+  assert.equal(candidatePackage.version, "0.3.0");
   assert.equal(candidatePackage.exports["./styles/*"], "./styles/*");
   assert.equal(candidatePackage.files.includes("reports"), true);
   assert.equal(candidatePackage.files.includes("src"), true);

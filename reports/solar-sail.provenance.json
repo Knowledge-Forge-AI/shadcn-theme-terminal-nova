@@ -2,12 +2,12 @@
   "schema": "tfss.package-provenance-v1",
   "producer": {
     "package": "@knowledge-forge-ai/theme-forge-solar-sail",
-    "version": "0.3.0"
+    "version": "0.4.0"
   },
   "packageName": "@knowledge-forge-ai/shadcn-theme-terminal-nova",
-  "packageVersion": "0.2.0",
+  "packageVersion": "0.3.0",
   "language": "typescript",
-  "inventoryDigest": "b40924ec742deff017b879981b7e7c563b95370f6aa9dbe358f63304b2759fbb",
+  "inventoryDigest": "0afb02417cb8cd9a79073be22bfe5fa8989fc28af272a8278e896217ba2254f2",
   "inventoryExcludes": [
     "provenance.json"
   ],
@@ -18,9 +18,54 @@
       "sha256": "75abcbbd51ba409bfadc0ea775b173928715a6e6761c1a4271d16a77fe362291"
     },
     {
+      "path": "editor/index.d.ts",
+      "size": 313,
+      "sha256": "15366b450ff5b0430f19c6009f1e95152c3df470dc7f8198a93e3acf0341d02b"
+    },
+    {
+      "path": "editor/index.js",
+      "size": 4890,
+      "sha256": "09bf90e9042b645036070ab59d7b93955b2e34ac34849ee3dcbd0a7db853e91a"
+    },
+    {
+      "path": "editor/theme.css",
+      "size": 2228,
+      "sha256": "6f2a2fdd37bf9ad2f12ceabc2c50588dbb53b80bc330d8d2869297d1d0afc98b"
+    },
+    {
       "path": "LICENSE",
       "size": 34460,
       "sha256": "62eef07fc3ad238dd889ff98cf9ed87b3ef0f421579b6945f87ec37c608afb62"
+    },
+    {
+      "path": "math/index.d.ts",
+      "size": 90,
+      "sha256": "7e0f5403ee5b60765f25cfc9d63859b20dbb965cb1a302cc0144162c225ca7ba"
+    },
+    {
+      "path": "math/index.js",
+      "size": 464,
+      "sha256": "b5f2f0a3f8e12f0a7b00a20f2b3b2383f0ea48db9722d4d13321c1655d120891"
+    },
+    {
+      "path": "math/LICENSE-temml.txt",
+      "size": 1074,
+      "sha256": "12b4e5592a12baaf50637881f2cb9d66667b26b8d51a73cd8f0d6bcefe176ab6"
+    },
+    {
+      "path": "math/temml-local.css",
+      "size": 8992,
+      "sha256": "544f4e3fee4c36f4568e4f145fa626dc9573c5f4c96c523aadcc433c3989a239"
+    },
+    {
+      "path": "math/Temml.woff2",
+      "size": 9404,
+      "sha256": "fc70501355ae6d38ff0b80f825af153557d5f2f474198d6b9b7dd2d3a291a0cc"
+    },
+    {
+      "path": "math/theme.css",
+      "size": 707,
+      "sha256": "02ba51253b7235283f1d69083ae1ca0ed71e894cd79b1b036f6eb20a8b2ac259"
     },
     {
       "path": "NOTICE",
@@ -29,18 +74,18 @@
     },
     {
       "path": "package.json",
-      "size": 883,
-      "sha256": "aa63bc849548a33518c0d87a35dbb890f68ca845407008d194e1d16aea84d1ac"
+      "size": 1208,
+      "sha256": "d75dc4c541052099d1777c8ef52540cf8dabe51522e39a80afee46b5d711b7af"
     },
     {
       "path": "README.md",
-      "size": 972,
-      "sha256": "267e5aa25d7f140632ba5e269d56fb33de6d6b0a62004c7a0492d58601107e95"
+      "size": 2203,
+      "sha256": "4392d969b901e995d68a093fd02f38c828551ac6848955b4671166687313fb6a"
     },
     {
       "path": "src/index.ts",
-      "size": 3810,
-      "sha256": "3616c1260d44d9f49fa5b50aa577c1f90ec846ff6bbf54ac8a166e10c221d6b2"
+      "size": 4530,
+      "sha256": "73237978e6bf96f514e2bd4dc57fdbb3d839a10c36b39db0bbcdc4ce1cd607c8"
     },
     {
       "path": "styles/theme.css",
@@ -50,12 +95,12 @@
     {
       "path": "theme.descriptor.json",
       "size": 578,
-      "sha256": "041ec3b3fe5ecdbbe6f4a6a309cf3219c2219531c7f0927b545b950aa228f24f"
+      "sha256": "95f3f6d60111bc503ae9f4df99c5612e31e74d78838143d2f774665c288e3e60"
     },
     {
       "path": "theme.json",
-      "size": 2517,
-      "sha256": "8f7213793ebc7307346ffc1b883014ede76c352d85b5bf86d69fdba09bf5f201"
+      "size": 3110,
+      "sha256": "de9adf651c108bc8a5909599040a9bf8886e232adbbbe001984cff4673d8f058"
     },
     {
       "path": "tsconfig.json",

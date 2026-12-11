@@ -29,7 +29,7 @@
     {
       "path": "anime/solar.mapping.json",
       "bytes": 31263,
-      "sha256": "60971ba62f61b501a53d253cdbc4bb5802301c04486d041b96f1bce5acd44fe8"
+      "sha256": "0b9591b79a5f29425d55515b1093c2d7f6fa5cb64e1103371e4b5d9eff0f7cd5"
     },
     {
       "path": "anime/sttn.catalog.json",
@@ -79,7 +79,7 @@
     {
       "path": "catalog.json",
       "bytes": 286807,
-      "sha256": "0e635f5efc8d0df6867601530c26a919e992f9dc5170666b39fbbb0847a39351"
+      "sha256": "dd02a96cce25488f2778bd006a98221be80b400301042115e191dc8b625293e5"
     },
     {
       "path": "developer/appearance-extensions.css",
@@ -109,7 +109,7 @@
     {
       "path": "developer/solar.mapping.json",
       "bytes": 31275,
-      "sha256": "6621225e9625f7e31b4c50e1cb6e721fc3ffab26fab48002b8af26ddd5ba2d69"
+      "sha256": "ebd6ee5d6313694d7655b5034a39a895a7251b9710ede745a1067a5835defbf0"
     },
     {
       "path": "developer/sttn.catalog.json",
@@ -184,7 +184,7 @@
     {
       "path": "gamer/solar.mapping.json",
       "bytes": 31272,
-      "sha256": "5c570112a0b215851aa90c254061b126d4db1530c3f52856ce6c5fa37178f983"
+      "sha256": "567b7e6b90f4127d6c4248bb46096a0d8f221934242cbae0ae58f183105c8e71"
     },
     {
       "path": "gamer/sttn.catalog.json",
@@ -259,7 +259,7 @@
     {
       "path": "graphic-designer/solar.mapping.json",
       "bytes": 31260,
-      "sha256": "caac449f8916b2340fffd520ba8b71937933f2025d1ea21cc3667ef3072f4c97"
+      "sha256": "d671b804c9f5157cf1c116edcb86f1edae902e51d1582b7079d2e448030b6bdf"
     },
     {
       "path": "graphic-designer/sttn.catalog.json",
@@ -334,7 +334,7 @@
     {
       "path": "nebular/solar.mapping.json",
       "bytes": 21932,
-      "sha256": "be1d3d3f51f0408c848e89b5254428cc88c8c0e7386ce148ca0faa14c6191aa3"
+      "sha256": "fa16de158d60c9a5d22c1d883d1c27796cb9cc52157b7962d2d57219d2aadde1"
     },
     {
       "path": "nebular/sttn.catalog.json",
@@ -414,7 +414,7 @@
     {
       "path": "terminal-nova/solar.mapping.json",
       "bytes": 21943,
-      "sha256": "ae7d89e5935982d7b8bfce6511390cbb99e675c6a9d3244062456f7d9a5ccd13"
+      "sha256": "aef212450128c75bf591119aed589c3506233624b244f3dabce6edc8852f2d25"
     },
     {
       "path": "terminal-nova/sttn.catalog.json",
@@ -462,5 +462,5 @@
       "sha256": "74f6bac4dadaa3c48829a62d1e246c03b0196f2c8602768fe0bc38e641c218bd"
     }
   ],
-  "digest": "d9f94a7f5ce0730098d840e409ca588caefc2e05c45fbec02d749d25f418fb51"
+  "digest": "24a697d8e7ce512356475eb6ee5618b3accb56965a251e0a0ae4e0f71aa892c0"
 }

@@ -2,16 +2,16 @@
   "schema": "cttn.package-provenance-v1",
   "producer": {
     "package": "@knowledge-forge-ai/shadcn-theme-terminal-nova",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "role": "standalone-public-producer",
     "tool": "tools/compose-lib.mjs",
-    "sourceSha256": "b3b5b1edf64743a84e145b534fb94db01856a00342909f06efd48d1d077c745e",
-    "producerInventoryDigest": "f9c9a4868aa8ecc0340cc428546743657094df41caf9dd8db19727f4b4c7f47e"
+    "sourceSha256": "5187e961b68ac1ec4a77b31155e7e900eab255ba6f8dd2c9738d3442f8c1fb15",
+    "producerInventoryDigest": "807019d6c5e5b242c90b8d7c9cdabe9c54adffa6bc99b14e6e2eadf09e296e5e"
   },
   "packageName": "@knowledge-forge-ai/shadcn-theme-terminal-nova",
-  "packageVersion": "0.2.0",
+  "packageVersion": "0.3.0",
   "language": "typescript",
-  "inventoryDigest": "98a70a92e9d52d1304d63705932807ea0c2b6bb85f3cc381fa4cdcdd8a5e7bcd",
+  "inventoryDigest": "edca36e74cb917fcf891ed7445c8056093e59c853ad2df1af9d4ee3b951bf928",
   "inventoryExcludes": [
     "provenance.json"
   ],
@@ -33,13 +33,28 @@
     },
     {
       "path": "composition.json",
-      "size": 46195,
-      "sha256": "44add2bbe281788e3d2f3bdaec3f453b280368fe426604f5d0daeeb760d536cc"
+      "size": 46363,
+      "sha256": "fee408a89a3a52147e7f9e43703daa1e5727a463ef1b5ce01967ac0599f6d58c"
     },
     {
       "path": "CONTRIBUTING.md",
       "size": 1502,
       "sha256": "370542c2ac22e5ad045f9d75b11bf603afb4cdb3c8d4c16721b33b601a3e8c9a"
+    },
+    {
+      "path": "editor/index.d.ts",
+      "size": 313,
+      "sha256": "15366b450ff5b0430f19c6009f1e95152c3df470dc7f8198a93e3acf0341d02b"
+    },
+    {
+      "path": "editor/index.js",
+      "size": 4890,
+      "sha256": "09bf90e9042b645036070ab59d7b93955b2e34ac34849ee3dcbd0a7db853e91a"
+    },
+    {
+      "path": "editor/theme.css",
+      "size": 2228,
+      "sha256": "6f2a2fdd37bf9ad2f12ceabc2c50588dbb53b80bc330d8d2869297d1d0afc98b"
     },
     {
       "path": "LICENSE",
@@ -48,8 +63,38 @@
     },
     {
       "path": "loom-counterpart/terminal-nova.loom.theme.json",
-      "size": 12739,
-      "sha256": "1c0a90c7aba31ff3daf794ec1ecc8bb64edf081e7fcafb8c62d4c218c586e294"
+      "size": 12797,
+      "sha256": "90fc2b892eeabb5cb1af0bbf1d7abd7cfc5ef0388e017a5f3b03736253a3ca7b"
+    },
+    {
+      "path": "math/index.d.ts",
+      "size": 90,
+      "sha256": "7e0f5403ee5b60765f25cfc9d63859b20dbb965cb1a302cc0144162c225ca7ba"
+    },
+    {
+      "path": "math/index.js",
+      "size": 464,
+      "sha256": "b5f2f0a3f8e12f0a7b00a20f2b3b2383f0ea48db9722d4d13321c1655d120891"
+    },
+    {
+      "path": "math/LICENSE-temml.txt",
+      "size": 1074,
+      "sha256": "12b4e5592a12baaf50637881f2cb9d66667b26b8d51a73cd8f0d6bcefe176ab6"
+    },
+    {
+      "path": "math/temml-local.css",
+      "size": 8992,
+      "sha256": "544f4e3fee4c36f4568e4f145fa626dc9573c5f4c96c523aadcc433c3989a239"
+    },
+    {
+      "path": "math/Temml.woff2",
+      "size": 9404,
+      "sha256": "fc70501355ae6d38ff0b80f825af153557d5f2f474198d6b9b7dd2d3a291a0cc"
+    },
+    {
+      "path": "math/theme.css",
+      "size": 707,
+      "sha256": "02ba51253b7235283f1d69083ae1ca0ed71e894cd79b1b036f6eb20a8b2ac259"
     },
     {
       "path": "NOTICE",
@@ -58,13 +103,13 @@
     },
     {
       "path": "package.json",
-      "size": 1593,
-      "sha256": "7e5a8657a910fcdfd9f50fa73d0df4e4f19409190cc257ce630c55cf97c62e4d"
+      "size": 1918,
+      "sha256": "c60bf4987956e7b1ad6a0e3cdc85d5cd890a6ac423949ff0dbd3577e094452e0"
     },
     {
       "path": "README.md",
-      "size": 2952,
-      "sha256": "4a27fffebc4baf64f712f44b82926d85b9932e72aa28d922cf6edc043e1d2541"
+      "size": 4014,
+      "sha256": "1ab2f72030b878ac14e9f1ff311250173ef5a8144db141feb5069caab72a558d"
     },
     {
       "path": "reports/appearances/appearance-extensions/anime.css",
@@ -99,12 +144,12 @@
     {
       "path": "reports/appearances/catalog.json",
       "size": 286807,
-      "sha256": "0e635f5efc8d0df6867601530c26a919e992f9dc5170666b39fbbb0847a39351"
+      "sha256": "dd02a96cce25488f2778bd006a98221be80b400301042115e191dc8b625293e5"
     },
     {
       "path": "reports/appearances/inventory.json",
       "size": 15081,
-      "sha256": "d20eddba49b146a45c3c38e1bf0554d1145853da1b9cbd970aff7e693a862438"
+      "sha256": "3bda08f0c9c1c05c7e0942b9b3e328cffb2315e5693bbf79dc5236c4442b8d19"
     },
     {
       "path": "reports/appearances/mappings/anime/application-extension.mapping.json",
@@ -119,7 +164,7 @@
     {
       "path": "reports/appearances/mappings/anime/solar.mapping.json",
       "size": 31263,
-      "sha256": "60971ba62f61b501a53d253cdbc4bb5802301c04486d041b96f1bce5acd44fe8"
+      "sha256": "0b9591b79a5f29425d55515b1093c2d7f6fa5cb64e1103371e4b5d9eff0f7cd5"
     },
     {
       "path": "reports/appearances/mappings/developer/application-extension.mapping.json",
@@ -134,7 +179,7 @@
     {
       "path": "reports/appearances/mappings/developer/solar.mapping.json",
       "size": 31275,
-      "sha256": "6621225e9625f7e31b4c50e1cb6e721fc3ffab26fab48002b8af26ddd5ba2d69"
+      "sha256": "ebd6ee5d6313694d7655b5034a39a895a7251b9710ede745a1067a5835defbf0"
     },
     {
       "path": "reports/appearances/mappings/gamer/application-extension.mapping.json",
@@ -149,7 +194,7 @@
     {
       "path": "reports/appearances/mappings/gamer/solar.mapping.json",
       "size": 31272,
-      "sha256": "5c570112a0b215851aa90c254061b126d4db1530c3f52856ce6c5fa37178f983"
+      "sha256": "567b7e6b90f4127d6c4248bb46096a0d8f221934242cbae0ae58f183105c8e71"
     },
     {
       "path": "reports/appearances/mappings/graphic-designer/application-extension.mapping.json",
@@ -164,7 +209,7 @@
     {
       "path": "reports/appearances/mappings/graphic-designer/solar.mapping.json",
       "size": 31260,
-      "sha256": "caac449f8916b2340fffd520ba8b71937933f2025d1ea21cc3667ef3072f4c97"
+      "sha256": "d671b804c9f5157cf1c116edcb86f1edae902e51d1582b7079d2e448030b6bdf"
     },
     {
       "path": "reports/appearances/mappings/nebular/application-extension.mapping.json",
@@ -179,7 +224,7 @@
     {
       "path": "reports/appearances/mappings/nebular/solar.mapping.json",
       "size": 21932,
-      "sha256": "be1d3d3f51f0408c848e89b5254428cc88c8c0e7386ce148ca0faa14c6191aa3"
+      "sha256": "fa16de158d60c9a5d22c1d883d1c27796cb9cc52157b7962d2d57219d2aadde1"
     },
     {
       "path": "reports/appearances/mappings/terminal-nova/application-extension.mapping.json",
@@ -194,7 +239,7 @@
     {
       "path": "reports/appearances/mappings/terminal-nova/solar.mapping.json",
       "size": 21943,
-      "sha256": "ae7d89e5935982d7b8bfce6511390cbb99e675c6a9d3244062456f7d9a5ccd13"
+      "sha256": "aef212450128c75bf591119aed589c3506233624b244f3dabce6edc8852f2d25"
     },
     {
       "path": "reports/appearances/source/catalog.json",
@@ -204,12 +249,12 @@
     {
       "path": "reports/appearances/source/engines.json",
       "size": 1040,
-      "sha256": "9334e4df9d0d2bdca871a3a537ff15a5108de81b79a14839aa7b61250170830d"
+      "sha256": "d45991b31d58d6df237a7f6821a05a2e8060bbb52390c6f0b88689610bfd0143"
     },
     {
       "path": "reports/appearances/source/inventory.json",
       "size": 1789,
-      "sha256": "b6593516d66b345efe2f6b2b0aa810be7ab785ab8bc0671536b79e807800fd4e"
+      "sha256": "902bce40125cd8a2e49a18690f971d4fb16ddcdc0f169e0602d76a389cc77507"
     },
     {
       "path": "reports/appearances/source/profiles/anime.profile.json",
@@ -279,12 +324,12 @@
     {
       "path": "reports/solar-sail.mapping.json",
       "size": 21943,
-      "sha256": "ae7d89e5935982d7b8bfce6511390cbb99e675c6a9d3244062456f7d9a5ccd13"
+      "sha256": "aef212450128c75bf591119aed589c3506233624b244f3dabce6edc8852f2d25"
     },
     {
       "path": "reports/solar-sail.provenance.json",
-      "size": 1894,
-      "sha256": "88d23cbe5198061f0c44cd32fb1f718180b1d51f70d0356b6261404b8a7f7699"
+      "size": 3245,
+      "sha256": "d404e26daf59186fb87021ce01c151eed3d27ccf923001b7dced03e4f37f384b"
     },
     {
       "path": "reports/stellar-loom.mapping.json",
@@ -304,12 +349,12 @@
     {
       "path": "src/appearance-catalog.ts",
       "size": 287015,
-      "sha256": "aeb840de8407c1e10cedaffe2de38ec195341c3cd8e4566d8f8f34db9ccfc479"
+      "sha256": "5cf52caee56e662eb3dee5b710da593aa640faa600bbd5ac38cab328454e80dc"
     },
     {
       "path": "src/index.ts",
-      "size": 3998,
-      "sha256": "19cf4d0c93743f5e71e80dd33131dfd3c90f112cc8c497746eeabd0c8bce5be9"
+      "size": 4718,
+      "sha256": "5be4263f5e19181f0ed6fc601e55de3de3669bcfee970742155c31e73fcdfcb2"
     },
     {
       "path": "src/status.ts",
@@ -414,12 +459,12 @@
     {
       "path": "theme.descriptor.json",
       "size": 578,
-      "sha256": "041ec3b3fe5ecdbbe6f4a6a309cf3219c2219531c7f0927b545b950aa228f24f"
+      "sha256": "95f3f6d60111bc503ae9f4df99c5612e31e74d78838143d2f774665c288e3e60"
     },
     {
       "path": "theme.json",
-      "size": 2517,
-      "sha256": "8f7213793ebc7307346ffc1b883014ede76c352d85b5bf86d69fdba09bf5f201"
+      "size": 3110,
+      "sha256": "de9adf651c108bc8a5909599040a9bf8886e232adbbbe001984cff4673d8f058"
     },
     {
       "path": "tsconfig.json",
@@ -429,7 +474,7 @@
   ],
   "generator": {
     "package": "@knowledge-forge-ai/theme-forge-solar-sail",
-    "version": "0.3.0"
+    "version": "0.4.0"
   },
   "generatorProvenancePath": "reports/solar-sail.provenance.json"
 }
