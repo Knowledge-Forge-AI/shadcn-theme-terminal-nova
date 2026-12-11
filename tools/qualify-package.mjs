@@ -81,7 +81,7 @@ assert.deepEqual(pkg.publishConfig, { access: "public", registry: "https://regis
 assert.equal(pkg.repository.url, "git+https://github.com/Knowledge-Forge-AI/shadcn-theme-terminal-nova.git");
 assert.equal(pkg.author, "Samuel Leighton Lair <sam.lair@knowledge-forge.ai>");
 assert.equal(pkg.license, "AGPL-3.0-or-later");
-assert.deepEqual(pkg.dependencies ?? {}, {});
+assert.deepEqual(pkg.dependencies ?? {}, { temml: "0.14.1" });
 assert.deepEqual(pkg.peerDependencies, { tailwindcss: "^4.0.0" });
 assert.deepEqual(pkg.devDependencies, { typescript: "7.0.2" });
 assert.equal(existsSync(join(consumer, "node_modules/typescript")), false);
@@ -103,6 +103,9 @@ assert.equal(statuses, direct);
 assert.deepEqual(Object.keys(statuses), ["healthy", "degraded", "error", "permission-denied", "loading", "empty"]);
 const css = readFileSync(fileURLToPath(import.meta.resolve("${name}/styles/theme.css")), "utf8");
 for (const token of ["@custom-variant dark", "@theme inline", ":root", ".dark", "--chart-5", "--sidebar-ring"]) assert.ok(css.includes(token), token);
+const { editorTheme } = await import("${name}/editor");
+assert.equal(typeof editorTheme, "function");
+for (const member of ["editor/theme.css", "math/theme.css", "math/temml-local.css", "math/Temml.woff2", "math/LICENSE-temml.txt"]) assert.ok(existsSync(fileURLToPath(import.meta.resolve(\`${name}/\${member}\`))), member);
 console.log("node-import: passed");
 `);
 writeFileSync(join(consumer, "ssr.mjs"), `import assert from "node:assert/strict";

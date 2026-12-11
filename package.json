@@ -1,6 +1,6 @@
 {
   "name": "@knowledge-forge-ai/shadcn-theme-terminal-nova",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": false,
   "publishConfig": {
     "access": "public",
@@ -25,6 +25,16 @@
     },
     "./styles/*": "./styles/*",
     "./theme.json": "./theme.json",
+    "./editor": {
+      "types": "./editor/index.d.ts",
+      "import": "./editor/index.js"
+    },
+    "./editor/*": "./editor/*",
+    "./math": {
+      "types": "./math/index.d.ts",
+      "import": "./math/index.js"
+    },
+    "./math/*": "./math/*",
     "./status": {
       "types": "./dist/status.d.ts",
       "import": "./dist/status.js"
@@ -42,6 +52,8 @@
     "LICENSE",
     "NOTICE",
     "COMMERCIAL-LICENSE.md",
+    "editor",
+    "math",
     "CLA.md",
     "CONTRIBUTING.md",
     ".github/pull_request_template.md",
@@ -56,6 +68,9 @@
   },
   "devDependencies": {
     "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "temml": "0.14.1"
   },
   "peerDependencies": {
     "tailwindcss": "^4.0.0"

@@ -51,6 +51,15 @@ export interface ThemeSpecification {
         fontMono?: string;
     };
     sourceProfileSha256?: string;
+    features?: {
+        math?: true;
+        editor?: {
+            syntax: {
+                light: Record<string, string>;
+                dark: Record<string, string>;
+            };
+        };
+    };
 }
 export declare const themeSpec: ThemeSpecification;
 export declare const themeCss = "./styles/theme.css";

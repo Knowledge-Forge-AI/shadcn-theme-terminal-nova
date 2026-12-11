@@ -7,13 +7,13 @@ export declare const appearanceCatalog: Readonly<{
     readonly engines: readonly [{
         readonly role: "solar";
         readonly package: "@knowledge-forge-ai/theme-forge-solar-sail";
-        readonly version: "0.3.0";
-        readonly sha256: "65070c3478a1d55476c1b09fbe1dcadfdf7c3d3aa54a154bc9ac9e299411f415";
+        readonly version: "0.4.0";
+        readonly sha256: "f0fe52ad4ec89f645e858cf591594f277f485c3c4b87d6d243722ba9609b0cc8";
     }, {
         readonly role: "loom";
         readonly package: "@knowledge-forge-ai/theme-forge-stellar-loom";
-        readonly version: "0.5.0";
-        readonly sha256: "4e7a7d436c09ba111f5dca8101876c6e085ad15859d96bab8f728c5669880b5f";
+        readonly version: "0.6.0";
+        readonly sha256: "b740de305ee97966601a1d5f0941e17f22859c8338797f798a78193b10a05cec";
     }];
     readonly sttnTemplateSha256: "436e278cdbe3a37e06048504df3897d65230318f17b7ebd754060c2866703324";
     readonly sourceIdentity: {
@@ -63,17 +63,17 @@ export declare const appearanceCatalog: Readonly<{
         readonly engines: readonly [{
             readonly role: "solar";
             readonly package: "@knowledge-forge-ai/theme-forge-solar-sail";
-            readonly version: "0.3.0";
-            readonly sha256: "65070c3478a1d55476c1b09fbe1dcadfdf7c3d3aa54a154bc9ac9e299411f415";
-            readonly integrity: "sha512-UFXyo3upUlj7x7eCMn9Aay9OlvnDhNZ4recQhl9YWA2OSAKnjNQGJZBfbYS6Q0XUO+nZY+oEG1Nvu3xAOuo8vg==";
-            readonly sha512: "sha512-UFXyo3upUlj7x7eCMn9Aay9OlvnDhNZ4recQhl9YWA2OSAKnjNQGJZBfbYS6Q0XUO+nZY+oEG1Nvu3xAOuo8vg==";
+            readonly version: "0.4.0";
+            readonly sha256: "f0fe52ad4ec89f645e858cf591594f277f485c3c4b87d6d243722ba9609b0cc8";
+            readonly integrity: "sha512-kHOoYq0JWEuWxhRNOGLQgYP5P4oU6bKIHaDjcZXcyYZjD80WUvyHIgS1AyRI3OOXJeGnWTxPDt4h8MXk4sjGyg==";
+            readonly sha512: "sha512-kHOoYq0JWEuWxhRNOGLQgYP5P4oU6bKIHaDjcZXcyYZjD80WUvyHIgS1AyRI3OOXJeGnWTxPDt4h8MXk4sjGyg==";
         }, {
             readonly role: "loom";
             readonly package: "@knowledge-forge-ai/theme-forge-stellar-loom";
-            readonly version: "0.5.0";
-            readonly sha256: "4e7a7d436c09ba111f5dca8101876c6e085ad15859d96bab8f728c5669880b5f";
-            readonly integrity: "sha512-1tgZbcrBCxLZj0rkhCX7XnEVUCAmecS2FefY7TPnjP9o82vSjKnj3h6g3DX/QT7u3CWn+pXfPzQokrlrp6Q8iQ==";
-            readonly sha512: "sha512-1tgZbcrBCxLZj0rkhCX7XnEVUCAmecS2FefY7TPnjP9o82vSjKnj3h6g3DX/QT7u3CWn+pXfPzQokrlrp6Q8iQ==";
+            readonly version: "0.6.0";
+            readonly sha256: "b740de305ee97966601a1d5f0941e17f22859c8338797f798a78193b10a05cec";
+            readonly integrity: "sha512-lKTj3uFuffWQFjnmGckdvj1BBFVaPt5c0ReaKB05fYYozR546Z6COkwPuVBahM1kfn5CgyLO+KRQJHDaSyMYhA==";
+            readonly sha512: "sha512-lKTj3uFuffWQFjnmGckdvj1BBFVaPt5c0ReaKB05fYYozR546Z6COkwPuVBahM1kfn5CgyLO+KRQJHDaSyMYhA==";
         }];
     };
     readonly families: readonly [{

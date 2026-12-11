@@ -29,7 +29,9 @@ const appearanceInputs = {
   templateSource,
   profiles: profileInputs,
 };
-const acceptedCollectionDigest = "d9f94a7f5ce0730098d840e409ca588caefc2e05c45fbec02d749d25f418fb51";
+// Rebound to Solar Sail 0.4.0 and Stellar Loom 0.6.0: only the solar mapping reports and the
+// catalog changed (they record the engine identity); every appearance stylesheet is unchanged.
+const acceptedCollectionDigest = "61ef6bc556d5c79e23dc1f429e16ec409de9cea1ff1239c55132fe5ae21c38d4";
 const json = value => JSON.stringify(value, null, 2) + "\n";
 let engines;
 let collection;

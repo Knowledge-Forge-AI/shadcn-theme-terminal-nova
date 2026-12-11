@@ -3,14 +3,14 @@
   "sourceProfileSha256": "fe3c5e92ef17171bb018356e72d31e825291d81bb225a167885adea5dcf330bf",
   "canonicalDigest": "9711b4ba1e4183f313b4ecb941e50e826654574b08fedeb6361cba76f890c078",
   "sttnSourceSha256": "436e278cdbe3a37e06048504df3897d65230318f17b7ebd754060c2866703324",
-  "generatorProvenanceSha256": "88d23cbe5198061f0c44cd32fb1f718180b1d51f70d0356b6261404b8a7f7699",
+  "generatorProvenanceSha256": "d404e26daf59186fb87021ce01c151eed3d27ccf923001b7dced03e4f37f384b",
   "composer": {
     "package": "@knowledge-forge-ai/shadcn-theme-terminal-nova",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "role": "standalone-public-producer",
     "tool": "tools/compose-lib.mjs",
-    "sourceSha256": "b3b5b1edf64743a84e145b534fb94db01856a00342909f06efd48d1d077c745e",
-    "producerInventoryDigest": "f9c9a4868aa8ecc0340cc428546743657094df41caf9dd8db19727f4b4c7f47e"
+    "sourceSha256": "5187e961b68ac1ec4a77b31155e7e900eab255ba6f8dd2c9738d3442f8c1fb15",
+    "producerInventoryDigest": "1fb03b5a9426930dd646407351a4ddc8d38f050bfa8c3ec310236b0aed0fe19e"
   },
   "producerInventory": {
     "files": [
@@ -26,13 +26,13 @@
       },
       {
         "path": "tools/compose-lib.mjs",
-        "size": 18457,
-        "sha256": "b3b5b1edf64743a84e145b534fb94db01856a00342909f06efd48d1d077c745e"
+        "size": 20629,
+        "sha256": "5187e961b68ac1ec4a77b31155e7e900eab255ba6f8dd2c9738d3442f8c1fb15"
       },
       {
         "path": "tools/compose.mjs",
         "size": 960,
-        "sha256": "eadb4d6bace481ff46384f1de8222ff19770903c21b3408463538d072e169a81"
+        "sha256": "6a52385387c14ff1aa0610158b80b9495621659595a075ecad03f2c9afb4c578"
       },
       {
         "path": "tools/source/appearance-catalog/anime.profile.json",
@@ -67,7 +67,12 @@
       {
         "path": "tools/source/engines.json",
         "size": 1040,
-        "sha256": "9334e4df9d0d2bdca871a3a537ff15a5108de81b79a14839aa7b61250170830d"
+        "sha256": "d44db2ac62d33f59ade5c86f72d5f69f40fca2e69b3a457f08c761817188417e"
+      },
+      {
+        "path": "tools/source/features.json",
+        "size": 37,
+        "sha256": "a54c0f9f369dbcb90580e9427d65133ca5a2d6d3a4c3766c0cf8777423751442"
       },
       {
         "path": "tools/source/legal/CLA.md",
@@ -102,7 +107,7 @@
       {
         "path": "tools/source/package-metadata.json",
         "size": 279,
-        "sha256": "3357e3039026f5748d8d69a3685759229ffefc1a3b3a8c0e13f1420a240c43bd"
+        "sha256": "fea6615734317215ca4089fb8feccf822d2d9ab07c626aab7f51368463623650"
       },
       {
         "path": "tools/source/package-publication.json",
@@ -111,8 +116,8 @@
       },
       {
         "path": "tools/source/README.md",
-        "size": 2952,
-        "sha256": "4a27fffebc4baf64f712f44b82926d85b9932e72aa28d922cf6edc043e1d2541"
+        "size": 4014,
+        "sha256": "1ab2f72030b878ac14e9f1ff311250173ef5a8144db141feb5069caab72a558d"
       },
       {
         "path": "tools/source/status.ts",
@@ -135,23 +140,23 @@
         "sha256": "fe3c5e92ef17171bb018356e72d31e825291d81bb225a167885adea5dcf330bf"
       }
     ],
-    "digest": "f9c9a4868aa8ecc0340cc428546743657094df41caf9dd8db19727f4b4c7f47e"
+    "digest": "1fb03b5a9426930dd646407351a4ddc8d38f050bfa8c3ec310236b0aed0fe19e"
   },
   "engines": [
     {
       "package": "@knowledge-forge-ai/theme-forge-solar-sail",
-      "version": "0.3.0",
-      "sha256": "65070c3478a1d55476c1b09fbe1dcadfdf7c3d3aa54a154bc9ac9e299411f415",
-      "integrity": "sha512-UFXyo3upUlj7x7eCMn9Aay9OlvnDhNZ4recQhl9YWA2OSAKnjNQGJZBfbYS6Q0XUO+nZY+oEG1Nvu3xAOuo8vg=="
+      "version": "0.4.0",
+      "sha256": "f0fe52ad4ec89f645e858cf591594f277f485c3c4b87d6d243722ba9609b0cc8",
+      "integrity": "sha512-kHOoYq0JWEuWxhRNOGLQgYP5P4oU6bKIHaDjcZXcyYZjD80WUvyHIgS1AyRI3OOXJeGnWTxPDt4h8MXk4sjGyg=="
     },
     {
       "package": "@knowledge-forge-ai/theme-forge-stellar-loom",
-      "version": "0.5.0",
-      "sha256": "4e7a7d436c09ba111f5dca8101876c6e085ad15859d96bab8f728c5669880b5f",
-      "integrity": "sha512-1tgZbcrBCxLZj0rkhCX7XnEVUCAmecS2FefY7TPnjP9o82vSjKnj3h6g3DX/QT7u3CWn+pXfPzQokrlrp6Q8iQ=="
+      "version": "0.6.0",
+      "sha256": "b740de305ee97966601a1d5f0941e17f22859c8338797f798a78193b10a05cec",
+      "integrity": "sha512-lKTj3uFuffWQFjnmGckdvj1BBFVaPt5c0ReaKB05fYYozR546Z6COkwPuVBahM1kfn5CgyLO+KRQJHDaSyMYhA=="
     }
   ],
-  "counterpartSha256": "1c0a90c7aba31ff3daf794ec1ecc8bb64edf081e7fcafb8c62d4c218c586e294",
+  "counterpartSha256": "90fc2b892eeabb5cb1af0bbf1d7abd7cfc5ef0388e017a5f3b03736253a3ca7b",
   "changes": [
     {
       "path": ".github/pull_request_template.md",
@@ -181,7 +186,7 @@
       "path": "loom-counterpart/terminal-nova.loom.theme.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "1c0a90c7aba31ff3daf794ec1ecc8bb64edf081e7fcafb8c62d4c218c586e294"
+      "afterSha256": "90fc2b892eeabb5cb1af0bbf1d7abd7cfc5ef0388e017a5f3b03736253a3ca7b"
     },
     {
       "path": "NOTICE",
@@ -192,14 +197,14 @@
     {
       "path": "package.json",
       "action": "replaced",
-      "beforeSha256": "aa63bc849548a33518c0d87a35dbb890f68ca845407008d194e1d16aea84d1ac",
-      "afterSha256": "7e5a8657a910fcdfd9f50fa73d0df4e4f19409190cc257ce630c55cf97c62e4d"
+      "beforeSha256": "d75dc4c541052099d1777c8ef52540cf8dabe51522e39a80afee46b5d711b7af",
+      "afterSha256": "c60bf4987956e7b1ad6a0e3cdc85d5cd890a6ac423949ff0dbd3577e094452e0"
     },
     {
       "path": "README.md",
       "action": "replaced",
-      "beforeSha256": "267e5aa25d7f140632ba5e269d56fb33de6d6b0a62004c7a0492d58601107e95",
-      "afterSha256": "4a27fffebc4baf64f712f44b82926d85b9932e72aa28d922cf6edc043e1d2541"
+      "beforeSha256": "4392d969b901e995d68a093fd02f38c828551ac6848955b4671166687313fb6a",
+      "afterSha256": "1ab2f72030b878ac14e9f1ff311250173ef5a8144db141feb5069caab72a558d"
     },
     {
       "path": "reports/appearances/appearance-extensions/anime.css",
@@ -241,13 +246,13 @@
       "path": "reports/appearances/catalog.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "0e635f5efc8d0df6867601530c26a919e992f9dc5170666b39fbbb0847a39351"
+      "afterSha256": "439138b420efbe28b7794d6f3fbdb508c1d80257fd5081c161b0ab9240a4f51f"
     },
     {
       "path": "reports/appearances/inventory.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "d20eddba49b146a45c3c38e1bf0554d1145853da1b9cbd970aff7e693a862438"
+      "afterSha256": "dacf69fb766bf6c540e6059ceb2b8b83025b5ebe0045b0e09a3066ca400729e4"
     },
     {
       "path": "reports/appearances/mappings/anime/application-extension.mapping.json",
@@ -265,7 +270,7 @@
       "path": "reports/appearances/mappings/anime/solar.mapping.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "60971ba62f61b501a53d253cdbc4bb5802301c04486d041b96f1bce5acd44fe8"
+      "afterSha256": "0b9591b79a5f29425d55515b1093c2d7f6fa5cb64e1103371e4b5d9eff0f7cd5"
     },
     {
       "path": "reports/appearances/mappings/developer/application-extension.mapping.json",
@@ -283,7 +288,7 @@
       "path": "reports/appearances/mappings/developer/solar.mapping.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "6621225e9625f7e31b4c50e1cb6e721fc3ffab26fab48002b8af26ddd5ba2d69"
+      "afterSha256": "ebd6ee5d6313694d7655b5034a39a895a7251b9710ede745a1067a5835defbf0"
     },
     {
       "path": "reports/appearances/mappings/gamer/application-extension.mapping.json",
@@ -301,7 +306,7 @@
       "path": "reports/appearances/mappings/gamer/solar.mapping.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "5c570112a0b215851aa90c254061b126d4db1530c3f52856ce6c5fa37178f983"
+      "afterSha256": "567b7e6b90f4127d6c4248bb46096a0d8f221934242cbae0ae58f183105c8e71"
     },
     {
       "path": "reports/appearances/mappings/graphic-designer/application-extension.mapping.json",
@@ -319,7 +324,7 @@
       "path": "reports/appearances/mappings/graphic-designer/solar.mapping.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "caac449f8916b2340fffd520ba8b71937933f2025d1ea21cc3667ef3072f4c97"
+      "afterSha256": "d671b804c9f5157cf1c116edcb86f1edae902e51d1582b7079d2e448030b6bdf"
     },
     {
       "path": "reports/appearances/mappings/nebular/application-extension.mapping.json",
@@ -337,7 +342,7 @@
       "path": "reports/appearances/mappings/nebular/solar.mapping.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "be1d3d3f51f0408c848e89b5254428cc88c8c0e7386ce148ca0faa14c6191aa3"
+      "afterSha256": "fa16de158d60c9a5d22c1d883d1c27796cb9cc52157b7962d2d57219d2aadde1"
     },
     {
       "path": "reports/appearances/mappings/terminal-nova/application-extension.mapping.json",
@@ -355,7 +360,7 @@
       "path": "reports/appearances/mappings/terminal-nova/solar.mapping.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "ae7d89e5935982d7b8bfce6511390cbb99e675c6a9d3244062456f7d9a5ccd13"
+      "afterSha256": "aef212450128c75bf591119aed589c3506233624b244f3dabce6edc8852f2d25"
     },
     {
       "path": "reports/appearances/source/catalog.json",
@@ -367,13 +372,13 @@
       "path": "reports/appearances/source/engines.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "9334e4df9d0d2bdca871a3a537ff15a5108de81b79a14839aa7b61250170830d"
+      "afterSha256": "d44db2ac62d33f59ade5c86f72d5f69f40fca2e69b3a457f08c761817188417e"
     },
     {
       "path": "reports/appearances/source/inventory.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "b6593516d66b345efe2f6b2b0aa810be7ab785ab8bc0671536b79e807800fd4e"
+      "afterSha256": "46952d6bbaf56ce0c86e28caad3a49c45aab445bc3beaa8fe8f5057e78dae3fe"
     },
     {
       "path": "reports/appearances/source/profiles/anime.profile.json",
@@ -457,13 +462,13 @@
       "path": "reports/solar-sail.mapping.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "ae7d89e5935982d7b8bfce6511390cbb99e675c6a9d3244062456f7d9a5ccd13"
+      "afterSha256": "aef212450128c75bf591119aed589c3506233624b244f3dabce6edc8852f2d25"
     },
     {
       "path": "reports/solar-sail.provenance.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "88d23cbe5198061f0c44cd32fb1f718180b1d51f70d0356b6261404b8a7f7699"
+      "afterSha256": "d404e26daf59186fb87021ce01c151eed3d27ccf923001b7dced03e4f37f384b"
     },
     {
       "path": "reports/stellar-loom.mapping.json",
@@ -487,13 +492,13 @@
       "path": "src/appearance-catalog.ts",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "aeb840de8407c1e10cedaffe2de38ec195341c3cd8e4566d8f8f34db9ccfc479"
+      "afterSha256": "3944c5eaec5664fffea55ad22b5636b663affd4f5ac3f994eb03661f60403570"
     },
     {
       "path": "src/index.ts",
       "action": "replaced",
-      "beforeSha256": "3616c1260d44d9f49fa5b50aa577c1f90ec846ff6bbf54ac8a166e10c221d6b2",
-      "afterSha256": "19cf4d0c93743f5e71e80dd33131dfd3c90f112cc8c497746eeabd0c8bce5be9"
+      "beforeSha256": "73237978e6bf96f514e2bd4dc57fdbb3d839a10c36b39db0bbcdc4ce1cd607c8",
+      "afterSha256": "5be4263f5e19181f0ed6fc601e55de3de3669bcfee970742155c31e73fcdfcb2"
     },
     {
       "path": "src/status.ts",
@@ -667,18 +672,18 @@
         {
           "role": "solar",
           "package": "@knowledge-forge-ai/theme-forge-solar-sail",
-          "version": "0.3.0",
-          "sha256": "65070c3478a1d55476c1b09fbe1dcadfdf7c3d3aa54a154bc9ac9e299411f415",
-          "integrity": "sha512-UFXyo3upUlj7x7eCMn9Aay9OlvnDhNZ4recQhl9YWA2OSAKnjNQGJZBfbYS6Q0XUO+nZY+oEG1Nvu3xAOuo8vg==",
-          "sha512": "sha512-UFXyo3upUlj7x7eCMn9Aay9OlvnDhNZ4recQhl9YWA2OSAKnjNQGJZBfbYS6Q0XUO+nZY+oEG1Nvu3xAOuo8vg=="
+          "version": "0.4.0",
+          "sha256": "f0fe52ad4ec89f645e858cf591594f277f485c3c4b87d6d243722ba9609b0cc8",
+          "integrity": "sha512-kHOoYq0JWEuWxhRNOGLQgYP5P4oU6bKIHaDjcZXcyYZjD80WUvyHIgS1AyRI3OOXJeGnWTxPDt4h8MXk4sjGyg==",
+          "sha512": "sha512-kHOoYq0JWEuWxhRNOGLQgYP5P4oU6bKIHaDjcZXcyYZjD80WUvyHIgS1AyRI3OOXJeGnWTxPDt4h8MXk4sjGyg=="
         },
         {
           "role": "loom",
           "package": "@knowledge-forge-ai/theme-forge-stellar-loom",
-          "version": "0.5.0",
-          "sha256": "4e7a7d436c09ba111f5dca8101876c6e085ad15859d96bab8f728c5669880b5f",
-          "integrity": "sha512-1tgZbcrBCxLZj0rkhCX7XnEVUCAmecS2FefY7TPnjP9o82vSjKnj3h6g3DX/QT7u3CWn+pXfPzQokrlrp6Q8iQ==",
-          "sha512": "sha512-1tgZbcrBCxLZj0rkhCX7XnEVUCAmecS2FefY7TPnjP9o82vSjKnj3h6g3DX/QT7u3CWn+pXfPzQokrlrp6Q8iQ=="
+          "version": "0.6.0",
+          "sha256": "b740de305ee97966601a1d5f0941e17f22859c8338797f798a78193b10a05cec",
+          "integrity": "sha512-lKTj3uFuffWQFjnmGckdvj1BBFVaPt5c0ReaKB05fYYozR546Z6COkwPuVBahM1kfn5CgyLO+KRQJHDaSyMYhA==",
+          "sha512": "sha512-lKTj3uFuffWQFjnmGckdvj1BBFVaPt5c0ReaKB05fYYozR546Z6COkwPuVBahM1kfn5CgyLO+KRQJHDaSyMYhA=="
         }
       ]
     },
@@ -718,7 +723,7 @@
         {
           "path": "tools/source/engines.json",
           "size": 1040,
-          "sha256": "9334e4df9d0d2bdca871a3a537ff15a5108de81b79a14839aa7b61250170830d"
+          "sha256": "d44db2ac62d33f59ade5c86f72d5f69f40fca2e69b3a457f08c761817188417e"
         },
         {
           "path": "tools/source/sttn/v0.4/terminal-nova.theme.json",
@@ -731,7 +736,7 @@
           "sha256": "fe3c5e92ef17171bb018356e72d31e825291d81bb225a167885adea5dcf330bf"
         }
       ],
-      "digest": "2fe8c19a31de88c01ebb50e331c53132aecbe704849be80497e5408cdff9f69f"
+      "digest": "0ff5b4772fe6a2c57a8735bf668f98590d711ed4addaeb37dfdf04038f258604"
     },
     "generatedInventory": {
       "schema": "theme-forge.generated-appearance-inventory.v1",
@@ -764,7 +769,7 @@
         {
           "path": "anime/solar.mapping.json",
           "bytes": 31263,
-          "sha256": "60971ba62f61b501a53d253cdbc4bb5802301c04486d041b96f1bce5acd44fe8"
+          "sha256": "0b9591b79a5f29425d55515b1093c2d7f6fa5cb64e1103371e4b5d9eff0f7cd5"
         },
         {
           "path": "anime/sttn.catalog.json",
@@ -814,7 +819,7 @@
         {
           "path": "catalog.json",
           "bytes": 286807,
-          "sha256": "0e635f5efc8d0df6867601530c26a919e992f9dc5170666b39fbbb0847a39351"
+          "sha256": "439138b420efbe28b7794d6f3fbdb508c1d80257fd5081c161b0ab9240a4f51f"
         },
         {
           "path": "developer/appearance-extensions.css",
@@ -844,7 +849,7 @@
         {
           "path": "developer/solar.mapping.json",
           "bytes": 31275,
-          "sha256": "6621225e9625f7e31b4c50e1cb6e721fc3ffab26fab48002b8af26ddd5ba2d69"
+          "sha256": "ebd6ee5d6313694d7655b5034a39a895a7251b9710ede745a1067a5835defbf0"
         },
         {
           "path": "developer/sttn.catalog.json",
@@ -919,7 +924,7 @@
         {
           "path": "gamer/solar.mapping.json",
           "bytes": 31272,
-          "sha256": "5c570112a0b215851aa90c254061b126d4db1530c3f52856ce6c5fa37178f983"
+          "sha256": "567b7e6b90f4127d6c4248bb46096a0d8f221934242cbae0ae58f183105c8e71"
         },
         {
           "path": "gamer/sttn.catalog.json",
@@ -994,7 +999,7 @@
         {
           "path": "graphic-designer/solar.mapping.json",
           "bytes": 31260,
-          "sha256": "caac449f8916b2340fffd520ba8b71937933f2025d1ea21cc3667ef3072f4c97"
+          "sha256": "d671b804c9f5157cf1c116edcb86f1edae902e51d1582b7079d2e448030b6bdf"
         },
         {
           "path": "graphic-designer/sttn.catalog.json",
@@ -1069,7 +1074,7 @@
         {
           "path": "nebular/solar.mapping.json",
           "bytes": 21932,
-          "sha256": "be1d3d3f51f0408c848e89b5254428cc88c8c0e7386ce148ca0faa14c6191aa3"
+          "sha256": "fa16de158d60c9a5d22c1d883d1c27796cb9cc52157b7962d2d57219d2aadde1"
         },
         {
           "path": "nebular/sttn.catalog.json",
@@ -1149,7 +1154,7 @@
         {
           "path": "terminal-nova/solar.mapping.json",
           "bytes": 21943,
-          "sha256": "ae7d89e5935982d7b8bfce6511390cbb99e675c6a9d3244062456f7d9a5ccd13"
+          "sha256": "aef212450128c75bf591119aed589c3506233624b244f3dabce6edc8852f2d25"
         },
         {
           "path": "terminal-nova/sttn.catalog.json",
@@ -1197,7 +1202,7 @@
           "sha256": "74f6bac4dadaa3c48829a62d1e246c03b0196f2c8602768fe0bc38e641c218bd"
         }
       ],
-      "digest": "d9f94a7f5ce0730098d840e409ca588caefc2e05c45fbec02d749d25f418fb51"
+      "digest": "61ef6bc556d5c79e23dc1f429e16ec409de9cea1ff1239c55132fe5ae21c38d4"
     },
     "reportsRoot": "reports/appearances",
     "consumerFiles": {

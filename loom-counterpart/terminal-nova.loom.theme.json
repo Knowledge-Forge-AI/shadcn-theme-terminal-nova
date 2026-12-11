@@ -393,5 +393,9 @@
     },
     "layout": "standard",
     "fontLicenses": []
+  },
+  "features": {
+    "math": true,
+    "editor": true
   }
 }

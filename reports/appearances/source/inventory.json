@@ -34,7 +34,7 @@
     {
       "path": "tools/source/engines.json",
       "size": 1040,
-      "sha256": "9334e4df9d0d2bdca871a3a537ff15a5108de81b79a14839aa7b61250170830d"
+      "sha256": "d44db2ac62d33f59ade5c86f72d5f69f40fca2e69b3a457f08c761817188417e"
     },
     {
       "path": "tools/source/sttn/v0.4/terminal-nova.theme.json",
@@ -47,5 +47,5 @@
       "sha256": "fe3c5e92ef17171bb018356e72d31e825291d81bb225a167885adea5dcf330bf"
     }
   ],
-  "digest": "2fe8c19a31de88c01ebb50e331c53132aecbe704849be80497e5408cdff9f69f"
+  "digest": "0ff5b4772fe6a2c57a8735bf668f98590d711ed4addaeb37dfdf04038f258604"
 }
