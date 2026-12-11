@@ -36,7 +36,7 @@ test("composer identity is the actual standalone producer", () => {
   const composition = JSON.parse(text("composition.json"));
   assert.deepEqual(composition.composer, { package: "@knowledge-forge-ai/shadcn-theme-terminal-nova", version: "0.3.0", role: "standalone-public-producer",
     tool: "tools/compose-lib.mjs", sourceSha256: sha256(tree.get("tools/compose-lib.mjs")), producerInventoryDigest: composition.producerInventory.digest });
-  assert.deepEqual(composition.engines.map(e => e.sha256), ["f0fe52ad4ec89f645e858cf591594f277f485c3c4b87d6d243722ba9609b0cc8", "b740de305ee97966601a1d5f0941e17f22859c8338797f798a78193b10a05cec"]);
+  assert.deepEqual(composition.engines.map(e => e.sha256), ["f0fe52ad4ec89f645e858cf591594f277f485c3c4b87d6d243722ba9609b0cc8", "cb279156914eea2e7033b1db9266cd37b730ea5c4d99d71a4b6597351f22c436"]);
 });
 
 test("a changed profile cannot bypass the catalog-bound source identity", () => {

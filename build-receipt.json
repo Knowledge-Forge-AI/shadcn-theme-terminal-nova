@@ -2,8 +2,8 @@
   "schema": "cttn.build-receipt-v1",
   "packageName": "@knowledge-forge-ai/shadcn-theme-terminal-nova",
   "packageVersion": "0.3.0",
-  "sourceInventoryDigest": "2be32c1b05d7d1f9c5dc928739aa34f12e27b400126eb67b740e4c8126307382",
-  "provenanceSha256": "35c7fba8eace257df27f1c4fa34025e6547d32fb3229e6b46ef91f1ef8023b29",
+  "sourceInventoryDigest": "edca36e74cb917fcf891ed7445c8056093e59c853ad2df1af9d4ee3b951bf928",
+  "provenanceSha256": "79f467fc19340044fec2840cb44bc98f9d1d9a546ca15203891a6ecf7befb19d",
   "compiler": {
     "package": "typescript",
     "version": "7.0.2",
@@ -24,12 +24,12 @@
     {
       "path": "dist/appearance-catalog.d.ts",
       "size": 322777,
-      "sha256": "f923de83394154daed04a57e248ba7d03be27d6933e767f269cd35230cc2f615"
+      "sha256": "a66e85a1c5f8a74b25b424d9840233099ad1d92640e622c92b2691414fa82eeb"
     },
     {
       "path": "dist/appearance-catalog.js",
       "size": 371274,
-      "sha256": "386debb263bb7d2c709aa1304400ea8723667a8f02891735b85a3969c8dae1fa"
+      "sha256": "40db8bf9c32b6b7ab2d2dc7917e71e4dfa17f5b7e4ac121067e1e911d436828c"
     },
     {
       "path": "dist/index.d.ts",
@@ -52,5 +52,5 @@
       "sha256": "bd9dc9c301ebcb21938b853ae52a952dd19b744ffb3482ed70e1ab1d00d85821"
     }
   ],
-  "inventoryDigest": "f4212e2589ced7a336950af09ef6ca877fce2770df22bd18e173b48057b87df9"
+  "inventoryDigest": "86eea9270ac6cc5af0facdc89f4130d31694ee32f7ddcff70b1f5d8362ed5afa"
 }

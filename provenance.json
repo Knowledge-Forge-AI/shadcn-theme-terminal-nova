@@ -6,12 +6,12 @@
     "role": "standalone-public-producer",
     "tool": "tools/compose-lib.mjs",
     "sourceSha256": "5187e961b68ac1ec4a77b31155e7e900eab255ba6f8dd2c9738d3442f8c1fb15",
-    "producerInventoryDigest": "1fb03b5a9426930dd646407351a4ddc8d38f050bfa8c3ec310236b0aed0fe19e"
+    "producerInventoryDigest": "807019d6c5e5b242c90b8d7c9cdabe9c54adffa6bc99b14e6e2eadf09e296e5e"
   },
   "packageName": "@knowledge-forge-ai/shadcn-theme-terminal-nova",
   "packageVersion": "0.3.0",
   "language": "typescript",
-  "inventoryDigest": "2be32c1b05d7d1f9c5dc928739aa34f12e27b400126eb67b740e4c8126307382",
+  "inventoryDigest": "edca36e74cb917fcf891ed7445c8056093e59c853ad2df1af9d4ee3b951bf928",
   "inventoryExcludes": [
     "provenance.json"
   ],
@@ -34,7 +34,7 @@
     {
       "path": "composition.json",
       "size": 46363,
-      "sha256": "b93b3ecd662edfe982e92eecfdbed4566b2383ac913c8d38282f2315842791f5"
+      "sha256": "fee408a89a3a52147e7f9e43703daa1e5727a463ef1b5ce01967ac0599f6d58c"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -144,12 +144,12 @@
     {
       "path": "reports/appearances/catalog.json",
       "size": 286807,
-      "sha256": "439138b420efbe28b7794d6f3fbdb508c1d80257fd5081c161b0ab9240a4f51f"
+      "sha256": "dd02a96cce25488f2778bd006a98221be80b400301042115e191dc8b625293e5"
     },
     {
       "path": "reports/appearances/inventory.json",
       "size": 15081,
-      "sha256": "dacf69fb766bf6c540e6059ceb2b8b83025b5ebe0045b0e09a3066ca400729e4"
+      "sha256": "3bda08f0c9c1c05c7e0942b9b3e328cffb2315e5693bbf79dc5236c4442b8d19"
     },
     {
       "path": "reports/appearances/mappings/anime/application-extension.mapping.json",
@@ -249,12 +249,12 @@
     {
       "path": "reports/appearances/source/engines.json",
       "size": 1040,
-      "sha256": "d44db2ac62d33f59ade5c86f72d5f69f40fca2e69b3a457f08c761817188417e"
+      "sha256": "d45991b31d58d6df237a7f6821a05a2e8060bbb52390c6f0b88689610bfd0143"
     },
     {
       "path": "reports/appearances/source/inventory.json",
       "size": 1789,
-      "sha256": "46952d6bbaf56ce0c86e28caad3a49c45aab445bc3beaa8fe8f5057e78dae3fe"
+      "sha256": "902bce40125cd8a2e49a18690f971d4fb16ddcdc0f169e0602d76a389cc77507"
     },
     {
       "path": "reports/appearances/source/profiles/anime.profile.json",
@@ -349,7 +349,7 @@
     {
       "path": "src/appearance-catalog.ts",
       "size": 287015,
-      "sha256": "3944c5eaec5664fffea55ad22b5636b663affd4f5ac3f994eb03661f60403570"
+      "sha256": "5cf52caee56e662eb3dee5b710da593aa640faa600bbd5ac38cab328454e80dc"
     },
     {
       "path": "src/index.ts",
