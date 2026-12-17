@@ -110,7 +110,7 @@ test("producer and engine binding tamper", () => {
   edit(producer, "tools/compose-lib.mjs", text => text + "\n");
   assert.throws(() => verifyTree(producer, "repository"), /Producer member digest mismatch: tools\/compose-lib.mjs/);
   const engines = copy();
-  edit(engines, "tools/source/engines.json", text => text.replace("f0fe52ad", "70fe52ad"));
+  edit(engines, "tools/source/engines.json", text => text.replace("073ece9c", "173ece9c"));
   assert.throws(() => verifyTree(engines, "repository"), /Producer member digest mismatch: tools\/source\/engines.json/);
   const added = copy();
   added.set("tools/source/extra.json", Buffer.from("{}"));

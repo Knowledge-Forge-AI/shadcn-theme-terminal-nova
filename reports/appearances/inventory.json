@@ -79,7 +79,7 @@
     {
       "path": "catalog.json",
       "bytes": 286807,
-      "sha256": "dd02a96cce25488f2778bd006a98221be80b400301042115e191dc8b625293e5"
+      "sha256": "8210ab7079302d41e530d0211ba2779979194c47e34fc1d1955267125fb89a42"
     },
     {
       "path": "developer/appearance-extensions.css",
@@ -462,5 +462,5 @@
       "sha256": "74f6bac4dadaa3c48829a62d1e246c03b0196f2c8602768fe0bc38e641c218bd"
     }
   ],
-  "digest": "24a697d8e7ce512356475eb6ee5618b3accb56965a251e0a0ae4e0f71aa892c0"
+  "digest": "9759e9277629228996b2a76784f67681614a3b8974d172eec911cf520850129a"
 }

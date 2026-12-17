@@ -61,9 +61,9 @@ jobs:
         shell: bash
         run: |
           E="$RUNNER_TEMP/engines"; mkdir -p "$E"
-          npm pack @knowledge-forge-ai/theme-forge-solar-sail@0.3.0 @knowledge-forge-ai/theme-forge-stellar-loom@0.5.0 --ignore-scripts --registry https://registry.npmjs.org --cache "$RUNNER_TEMP/npm-cache" --pack-destination "$E"
-          echo "CTTN_SOLAR_TGZ=$E/knowledge-forge-ai-theme-forge-solar-sail-0.3.0.tgz" >> "$GITHUB_ENV"
-          echo "CTTN_LOOM_TGZ=$E/knowledge-forge-ai-theme-forge-stellar-loom-0.5.0.tgz" >> "$GITHUB_ENV"
+          npm pack @knowledge-forge-ai/theme-forge-solar-sail@0.4.0 @knowledge-forge-ai/theme-forge-stellar-loom@0.6.0 --ignore-scripts --registry https://registry.npmjs.org --cache "$RUNNER_TEMP/npm-cache" --pack-destination "$E"
+          echo "CTTN_SOLAR_TGZ=$E/knowledge-forge-ai-theme-forge-solar-sail-0.4.0.tgz" >> "$GITHUB_ENV"
+          echo "CTTN_LOOM_TGZ=$E/knowledge-forge-ai-theme-forge-stellar-loom-0.6.0.tgz" >> "$GITHUB_ENV"
       - name: Closed repository verification and byte-identical composition replay
         run: node tools/verify.mjs --repository --replay --solar "$CTTN_SOLAR_TGZ" --loom "$CTTN_LOOM_TGZ"
       - name: Regression and tamper tests

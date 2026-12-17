@@ -10,7 +10,7 @@
     "role": "standalone-public-producer",
     "tool": "tools/compose-lib.mjs",
     "sourceSha256": "5187e961b68ac1ec4a77b31155e7e900eab255ba6f8dd2c9738d3442f8c1fb15",
-    "producerInventoryDigest": "807019d6c5e5b242c90b8d7c9cdabe9c54adffa6bc99b14e6e2eadf09e296e5e"
+    "producerInventoryDigest": "7b132eefb0f7a8ef4a1a597ef36e5e69f5655a19c3bee1970438a34e404c24bd"
   },
   "producerInventory": {
     "files": [
@@ -67,7 +67,7 @@
       {
         "path": "tools/source/engines.json",
         "size": 1040,
-        "sha256": "d45991b31d58d6df237a7f6821a05a2e8060bbb52390c6f0b88689610bfd0143"
+        "sha256": "9b9a2ad4029e0e52e247b087b6cadd2f8ee014996ac7567227e161db5f0e2552"
       },
       {
         "path": "tools/source/features.json",
@@ -140,20 +140,20 @@
         "sha256": "fe3c5e92ef17171bb018356e72d31e825291d81bb225a167885adea5dcf330bf"
       }
     ],
-    "digest": "807019d6c5e5b242c90b8d7c9cdabe9c54adffa6bc99b14e6e2eadf09e296e5e"
+    "digest": "7b132eefb0f7a8ef4a1a597ef36e5e69f5655a19c3bee1970438a34e404c24bd"
   },
   "engines": [
     {
       "package": "@knowledge-forge-ai/theme-forge-solar-sail",
       "version": "0.4.0",
-      "sha256": "f0fe52ad4ec89f645e858cf591594f277f485c3c4b87d6d243722ba9609b0cc8",
-      "integrity": "sha512-kHOoYq0JWEuWxhRNOGLQgYP5P4oU6bKIHaDjcZXcyYZjD80WUvyHIgS1AyRI3OOXJeGnWTxPDt4h8MXk4sjGyg=="
+      "sha256": "073ece9cb150e44dba4f8e592efa9baa860db41e2be2a16cf56d9fc9f8a62aa7",
+      "integrity": "sha512-Dhye8Qb4MGEYOaeAnBgdFKHUX/4WCQPaU89wCv9FuTGpT9OF3cs7eIqEwe+Tql2bMRidryRRTGDw3/V4joRWkQ=="
     },
     {
       "package": "@knowledge-forge-ai/theme-forge-stellar-loom",
       "version": "0.6.0",
-      "sha256": "cb279156914eea2e7033b1db9266cd37b730ea5c4d99d71a4b6597351f22c436",
-      "integrity": "sha512-v7A7t62LZob8AyMKcOorv93w/4POSPDbydoUUPM1yuMj8f4YtBDWhy93ueB2LR3/Kd5g4PDu7m0U32KqzUSTjg=="
+      "sha256": "1b9a859af40e9d6b56019431dee7fdf70e0ad8abad71ee40811268197e969d91",
+      "integrity": "sha512-Bj2k9ctJgB2M86Qjld2BdxVQP9TavkAEnGpIMgl6QIX6sk+0fahGWn3v5GwmFhsUbmzohaYxdEClRfs2FbsCEQ=="
     }
   ],
   "counterpartSha256": "90fc2b892eeabb5cb1af0bbf1d7abd7cfc5ef0388e017a5f3b03736253a3ca7b",
@@ -246,13 +246,13 @@
       "path": "reports/appearances/catalog.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "dd02a96cce25488f2778bd006a98221be80b400301042115e191dc8b625293e5"
+      "afterSha256": "8210ab7079302d41e530d0211ba2779979194c47e34fc1d1955267125fb89a42"
     },
     {
       "path": "reports/appearances/inventory.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "3bda08f0c9c1c05c7e0942b9b3e328cffb2315e5693bbf79dc5236c4442b8d19"
+      "afterSha256": "0010dbbe42a9bd193a7c03283f819bd0060e31320509322e94b4e15ddfbaf3f4"
     },
     {
       "path": "reports/appearances/mappings/anime/application-extension.mapping.json",
@@ -372,13 +372,13 @@
       "path": "reports/appearances/source/engines.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "d45991b31d58d6df237a7f6821a05a2e8060bbb52390c6f0b88689610bfd0143"
+      "afterSha256": "9b9a2ad4029e0e52e247b087b6cadd2f8ee014996ac7567227e161db5f0e2552"
     },
     {
       "path": "reports/appearances/source/inventory.json",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "902bce40125cd8a2e49a18690f971d4fb16ddcdc0f169e0602d76a389cc77507"
+      "afterSha256": "1ac468dbcfc8227f6b0df8f0e2c549ad9bd8a3abc0a41ce3f7d2abc8a1b92f86"
     },
     {
       "path": "reports/appearances/source/profiles/anime.profile.json",
@@ -492,7 +492,7 @@
       "path": "src/appearance-catalog.ts",
       "action": "added",
       "beforeSha256": null,
-      "afterSha256": "5cf52caee56e662eb3dee5b710da593aa640faa600bbd5ac38cab328454e80dc"
+      "afterSha256": "b19eeede249b0b8f061462641f22eaf8010e538eb9e39f6ebd5c95b72eaccd55"
     },
     {
       "path": "src/index.ts",
@@ -673,17 +673,17 @@
           "role": "solar",
           "package": "@knowledge-forge-ai/theme-forge-solar-sail",
           "version": "0.4.0",
-          "sha256": "f0fe52ad4ec89f645e858cf591594f277f485c3c4b87d6d243722ba9609b0cc8",
-          "integrity": "sha512-kHOoYq0JWEuWxhRNOGLQgYP5P4oU6bKIHaDjcZXcyYZjD80WUvyHIgS1AyRI3OOXJeGnWTxPDt4h8MXk4sjGyg==",
-          "sha512": "sha512-kHOoYq0JWEuWxhRNOGLQgYP5P4oU6bKIHaDjcZXcyYZjD80WUvyHIgS1AyRI3OOXJeGnWTxPDt4h8MXk4sjGyg=="
+          "sha256": "073ece9cb150e44dba4f8e592efa9baa860db41e2be2a16cf56d9fc9f8a62aa7",
+          "integrity": "sha512-Dhye8Qb4MGEYOaeAnBgdFKHUX/4WCQPaU89wCv9FuTGpT9OF3cs7eIqEwe+Tql2bMRidryRRTGDw3/V4joRWkQ==",
+          "sha512": "sha512-Dhye8Qb4MGEYOaeAnBgdFKHUX/4WCQPaU89wCv9FuTGpT9OF3cs7eIqEwe+Tql2bMRidryRRTGDw3/V4joRWkQ=="
         },
         {
           "role": "loom",
           "package": "@knowledge-forge-ai/theme-forge-stellar-loom",
           "version": "0.6.0",
-          "sha256": "cb279156914eea2e7033b1db9266cd37b730ea5c4d99d71a4b6597351f22c436",
-          "integrity": "sha512-v7A7t62LZob8AyMKcOorv93w/4POSPDbydoUUPM1yuMj8f4YtBDWhy93ueB2LR3/Kd5g4PDu7m0U32KqzUSTjg==",
-          "sha512": "sha512-v7A7t62LZob8AyMKcOorv93w/4POSPDbydoUUPM1yuMj8f4YtBDWhy93ueB2LR3/Kd5g4PDu7m0U32KqzUSTjg=="
+          "sha256": "1b9a859af40e9d6b56019431dee7fdf70e0ad8abad71ee40811268197e969d91",
+          "integrity": "sha512-Bj2k9ctJgB2M86Qjld2BdxVQP9TavkAEnGpIMgl6QIX6sk+0fahGWn3v5GwmFhsUbmzohaYxdEClRfs2FbsCEQ==",
+          "sha512": "sha512-Bj2k9ctJgB2M86Qjld2BdxVQP9TavkAEnGpIMgl6QIX6sk+0fahGWn3v5GwmFhsUbmzohaYxdEClRfs2FbsCEQ=="
         }
       ]
     },
@@ -723,7 +723,7 @@
         {
           "path": "tools/source/engines.json",
           "size": 1040,
-          "sha256": "d45991b31d58d6df237a7f6821a05a2e8060bbb52390c6f0b88689610bfd0143"
+          "sha256": "9b9a2ad4029e0e52e247b087b6cadd2f8ee014996ac7567227e161db5f0e2552"
         },
         {
           "path": "tools/source/sttn/v0.4/terminal-nova.theme.json",
@@ -736,7 +736,7 @@
           "sha256": "fe3c5e92ef17171bb018356e72d31e825291d81bb225a167885adea5dcf330bf"
         }
       ],
-      "digest": "468fcade0a7c7694c3d7a2e660ef8e02da400723ccbc82c930fae5fa675c6a8a"
+      "digest": "fe3751bea82b71fe1de3c1d2e90596d4ab15986ad4c37f187ef1196b954f5481"
     },
     "generatedInventory": {
       "schema": "theme-forge.generated-appearance-inventory.v1",
@@ -819,7 +819,7 @@
         {
           "path": "catalog.json",
           "bytes": 286807,
-          "sha256": "dd02a96cce25488f2778bd006a98221be80b400301042115e191dc8b625293e5"
+          "sha256": "8210ab7079302d41e530d0211ba2779979194c47e34fc1d1955267125fb89a42"
         },
         {
           "path": "developer/appearance-extensions.css",
@@ -1202,7 +1202,7 @@
           "sha256": "74f6bac4dadaa3c48829a62d1e246c03b0196f2c8602768fe0bc38e641c218bd"
         }
       ],
-      "digest": "24a697d8e7ce512356475eb6ee5618b3accb56965a251e0a0ae4e0f71aa892c0"
+      "digest": "9759e9277629228996b2a76784f67681614a3b8974d172eec911cf520850129a"
     },
     "reportsRoot": "reports/appearances",
     "consumerFiles": {

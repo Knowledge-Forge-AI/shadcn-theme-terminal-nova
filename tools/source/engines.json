@@ -6,8 +6,8 @@
       "package": "@knowledge-forge-ai/theme-forge-solar-sail",
       "version": "0.4.0",
       "tarball": "https://registry.npmjs.org/@knowledge-forge-ai/theme-forge-solar-sail/-/theme-forge-solar-sail-0.4.0.tgz",
-      "sha256": "f0fe52ad4ec89f645e858cf591594f277f485c3c4b87d6d243722ba9609b0cc8",
-      "integrity": "sha512-kHOoYq0JWEuWxhRNOGLQgYP5P4oU6bKIHaDjcZXcyYZjD80WUvyHIgS1AyRI3OOXJeGnWTxPDt4h8MXk4sjGyg==",
+      "sha256": "073ece9cb150e44dba4f8e592efa9baa860db41e2be2a16cf56d9fc9f8a62aa7",
+      "integrity": "sha512-Dhye8Qb4MGEYOaeAnBgdFKHUX/4WCQPaU89wCv9FuTGpT9OF3cs7eIqEwe+Tql2bMRidryRRTGDw3/V4joRWkQ==",
       "entry": "dist/index.js"
     },
     {
@@ -15,8 +15,8 @@
       "package": "@knowledge-forge-ai/theme-forge-stellar-loom",
       "version": "0.6.0",
       "tarball": "https://registry.npmjs.org/@knowledge-forge-ai/theme-forge-stellar-loom/-/theme-forge-stellar-loom-0.6.0.tgz",
-      "sha256": "cb279156914eea2e7033b1db9266cd37b730ea5c4d99d71a4b6597351f22c436",
-      "integrity": "sha512-v7A7t62LZob8AyMKcOorv93w/4POSPDbydoUUPM1yuMj8f4YtBDWhy93ueB2LR3/Kd5g4PDu7m0U32KqzUSTjg==",
+      "sha256": "1b9a859af40e9d6b56019431dee7fdf70e0ad8abad71ee40811268197e969d91",
+      "integrity": "sha512-Bj2k9ctJgB2M86Qjld2BdxVQP9TavkAEnGpIMgl6QIX6sk+0fahGWn3v5GwmFhsUbmzohaYxdEClRfs2FbsCEQ==",
       "entry": "dist/index-catalog.js"
     }
   ]
