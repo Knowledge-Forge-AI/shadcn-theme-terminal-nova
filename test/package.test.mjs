@@ -16,17 +16,18 @@ const npm = argv => process.env.CTTN_NPM_CLI ? execFileSync(process.execPath, [p
 
 test("public package metadata", () => {
   assert.equal(pkg.name, "@knowledge-forge-ai/shadcn-theme-terminal-nova");
-  assert.equal(pkg.version, "0.2.0");
+  assert.equal(pkg.version, "0.3.0");
   assert.equal(pkg.private, false);
   assert.deepEqual(pkg.publishConfig, { access: "public", registry: "https://registry.npmjs.org/" });
   assert.deepEqual(pkg.repository, { type: "git", url: "git+https://github.com/Knowledge-Forge-AI/shadcn-theme-terminal-nova.git" });
   assert.equal(pkg.license, "AGPL-3.0-or-later");
   assert.equal(pkg.author, "Samuel Leighton Lair <sam.lair@knowledge-forge.ai>");
-  assert.equal(pkg.dependencies, undefined);
+  // renderMath imports Temml; it is the only runtime dependency.
+  assert.deepEqual(pkg.dependencies, { temml: "0.14.1" });
   assert.deepEqual(pkg.peerDependencies, { tailwindcss: "^4.0.0" });
   assert.deepEqual(pkg.devDependencies, { typescript: "7.0.2" });
   assert.deepEqual(pkg.scripts, { build: "tsc", prepack: "npm run build" });
-  assert.deepEqual(Object.keys(pkg.exports), [".", "./styles/*", "./theme.json", "./status"]);
+  assert.deepEqual(Object.keys(pkg.exports), [".", "./styles/*", "./theme.json", "./editor", "./editor/*", "./math", "./math/*", "./status"]);
 });
 
 test("legal files are the unchanged product sources", () => {

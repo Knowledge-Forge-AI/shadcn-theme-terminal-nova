@@ -1,5 +1,30 @@
 export const themeSpec = {
     "description": "Terminal Nova paired cyan/amber console identity",
+    "features": {
+        "editor": {
+            "syntax": {
+                "dark": {
+                    "comment": "#b9b4ad",
+                    "constant": "#e5cf8a",
+                    "function": "#ffac75",
+                    "keyword": "#f1a8cd",
+                    "number": "#e5cf8a",
+                    "string": "#83d9dd",
+                    "variable": "#c6b2f3"
+                },
+                "light": {
+                    "comment": "#625a55",
+                    "constant": "#756014",
+                    "function": "#9c3e0b",
+                    "keyword": "#8d3267",
+                    "number": "#756014",
+                    "string": "#126475",
+                    "variable": "#524598"
+                }
+            }
+        },
+        "math": true
+    },
     "name": "terminal-nova",
     "palette": {
         "dark": {

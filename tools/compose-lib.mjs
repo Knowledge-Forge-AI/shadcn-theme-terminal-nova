@@ -180,6 +180,43 @@ function addAppearanceOutputs(files, appearance, inputs) {
   return sourceInventory;
 }
 
+/** Representative TextMate scope per editor syntax category (as Stellar Loom maps them). */
+const CATEGORY_SCOPES = Object.freeze({
+  keyword: "keyword", string: "string", number: "constant.numeric", constant: "constant.language",
+  function: "entity.name.function", type: "entity.name.type", variable: "variable", comment: "comment",
+  punctuation: "punctuation", tag: "entity.name.tag", attribute: "entity.other.attribute-name",
+});
+
+/**
+ * Syntax category colors from STTN's TextMate rules, matched the way Stellar Loom matches
+ * them for its editor: a rule scope applies when it is a dot-separated prefix of the
+ * category's scope, the most specific rule wins and a later rule wins a tie. The shadcn
+ * editor therefore matches the Starlight one.
+ */
+export function syntaxColorsFromRules(mode) {
+  const colors = {};
+  for (const [category, scope] of Object.entries(CATEGORY_SCOPES)) {
+    let best;
+    for (const rule of mode.rules) for (const ruleScope of rule.scopes) {
+      if (typeof rule.foreground !== "string" || !(scope === ruleScope || scope.startsWith(`${ruleScope}.`))) continue;
+      const depth = ruleScope.split(".").length;
+      if (!best || depth >= best.depth) best = { depth, color: rule.foreground };
+    }
+    if (best) colors[category] = best.color;
+  }
+  return colors;
+}
+
+/** The opt-in features both Terminal Nova outputs carry (tools/source/features.json). */
+function readFeatures(sttn) {
+  const declared = JSON.parse(read("features.json"));
+  if (JSON.stringify(Object.keys(declared).sort()) !== JSON.stringify(["editor", "math"]) || declared.math !== true || declared.editor !== true) {
+    throw new Error("features.json must be exactly { math: true, editor: true }");
+  }
+  const syntax = { light: syntaxColorsFromRules(sttn.codePresentation.syntaxTheme.light), dark: syntaxColorsFromRules(sttn.codePresentation.syntaxTheme.dark) };
+  return { solar: { math: true, editor: { syntax } }, loom: { math: true, editor: true } };
+}
+
 /** Engines supplied by the caller (see loadEngines); composition has no provider dependency. */
 export function composeCandidate({ solar, loom, archives }, profileSource = read("terminal-nova.profile.json")) {
   const appearanceInputs = readAppearanceInputs();
@@ -190,11 +227,13 @@ export function composeCandidate({ solar, loom, archives }, profileSource = read
   const sttnSource = readFileSync(sttnPath, "utf8");
   const sttn = JSON.parse(sttnSource);
   if (sha256(sttnSource) !== sha256(appearanceInputs.templateSource)) throw new Error("STTN source/template bytes drift");
-  const counterpart = bound.mapToStellarLoom({ catalog: sttn });
+  const mappedCounterpart = bound.mapToStellarLoom({ catalog: sttn });
   // Mapping returns a syntax model separately. Keep published STTN codePresentation.
-  if (JSON.stringify(counterpart.catalog.codePresentation) !== JSON.stringify(sttn.codePresentation)) throw new Error("STTN code presentation drift");
+  if (JSON.stringify(mappedCounterpart.catalog.codePresentation) !== JSON.stringify(sttn.codePresentation)) throw new Error("STTN code presentation drift");
+  const features = readFeatures(sttn);
+  const counterpart = { ...mappedCounterpart, catalog: { ...mappedCounterpart.catalog, features: features.loom } };
   loom.validateThemeCatalog(counterpart.catalog);
-  const generated = solar.generateThemePackage({ themeSpec: mapped.specification, metadata: JSON.parse(read("package-metadata.json")), language: "typescript" });
+  const generated = solar.generateThemePackage({ themeSpec: { ...mapped.specification, features: features.solar }, metadata: JSON.parse(read("package-metadata.json")), language: "typescript" });
   const reported = [generated.provenance.producer, { package: loom.COMPILER_PACKAGE, version: loom.COMPILER_VERSION }];
   if (!Array.isArray(archives) || archives.length !== 2 || reported.some((engine, i) => engine.package !== archives[i].package || engine.version !== archives[i].version)) throw new Error("Engine archive binding mismatch");
   const appearance = compileAppearanceCollection({ solar, loom, archives }, appearanceInputs);

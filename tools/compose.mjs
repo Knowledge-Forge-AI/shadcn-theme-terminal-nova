@@ -1,6 +1,6 @@
 import { rmSync } from "node:fs";
 import { loadEngines, writeCandidate } from "./compose-lib.mjs";
-const usage = "Usage: node tools/compose.mjs --solar <solar-sail-0.3.0.tgz> --loom <stellar-loom-0.5.0.tgz> --out <absolute-absent-directory>";
+const usage = "Usage: node tools/compose.mjs --solar <solar-sail-0.4.0.tgz> --loom <stellar-loom-0.6.0.tgz> --out <absolute-absent-directory>";
 const args = process.argv.slice(2);
 const options = {};
 for (let i = 0; i < args.length; i += 2) {

@@ -12,7 +12,7 @@
   },
   "compiler": {
     "name": "@knowledge-forge-ai/theme-forge-solar-sail",
-    "version": "0.3.0"
+    "version": "0.4.0"
   },
   "options": {
     "sourceProfileSha256": "f5880e7d49d6f8f3550c7ad2f338b0fc6036c7b70f053534da1947428cd4a303"
@@ -980,5 +980,5 @@
     "unsupported": 52,
     "generatedDefaultsCount": 0
   },
-  "digest": "51eac8570a0117c0ffe9afbe8e4cd9958e6adc025c9212590789b1b11be6d42b"
+  "digest": "8b352198c598bc0bd1e7fe92d044c026fbf22fe7426eedf9779e9672bf7ccc31"
 }
